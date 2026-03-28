@@ -16,7 +16,9 @@ function App() {
     formData.append("audio", file);
 
     try {
-      const res = await axios.post("http://localhost:5000/upload", formData);
+      const res = await axios.post(
+        "https://meeting-ai-1-envz.onrender.com/upload"
+        , formData);
       setData(res.data);
 
       // add status to tasks
